@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  padding: 20px;
+}
+
+/* Subtitle */
+.subtitle {
+  color: #fff;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* Title with pulse animation */
+.title {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #fff;
+  text-align: center;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { text-shadow: 0 0 5px #fff, 0 0 10px #66a6ff; }
+  50% { text-shadow: 0 0 20px #fff, 0 0 40px #66a6ff; }
+  100% { text-shadow: 0 0 5px #fff, 0 0 10px #66a6ff; }
+}
+
+/* Calculator box */
+.calculator {
+  background: #fff;
+  width: 420px;
+  height: 600px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+/* Result display */
+.result {
+  width: 100%;
+  height: 60px;
+  font-size: 22px;
+  text-align: right;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding-right: 10px;
+  margin-bottom: 15px;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  gap: 10px;
+  flex: 1; /* fill remaining height */
+}
+
+button {
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: linear-gradient(145deg, #ffffff, #d1d1d1);
+  box-shadow: 5px 5px 10px #b3b3b3, -5px -5px 10px #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.2s ease-in-out;
+  width: 100%;
+  height: 100%;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: #66a6ff;
+  color: #fff;
+  box-shadow: 0px 0px 15px #66a6ff;
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: inset 5px 5px 10px #b3b3b3, inset -5px -5px 10px #ffffff;
+}
+
+/* Special buttons */
+.clear {
+  background: #ff4d4d;
+  color: white;
+  font-weight: bold;
+  grid-column: span 2;
+}
+
+.clear:hover {
+  background: #e60000;
+}
+
+.equal {
+  background: #4CAF50;
+  color: white;
+  font-weight: bold;
+  grid-column: span 2;
+}
+
+.equal:hover {
+  background: #2e8b57;
+}
